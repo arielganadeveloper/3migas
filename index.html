@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Migas — Panadería & Café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Nunito+Sans:wght@300;400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="mark">Migas</a>
+    <nav class="main-nav">
+      <a href="#menu">Menú</a>
+      <a href="#galeria">Galería</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#menu">Menú</a>
+  <a href="#galeria">Galería</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#visitanos">Visítanos</a>
+</nav>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Panadería de barrio</p>
+      <h1>Pan caliente,<br><span class="script">café con calma.</span></h1>
+      <p class="hero-sub">Horneamos desde las 7 de la mañana. Todo hecho a mano, todos los días, en Ñuñoa.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Ver el menú</a>
+        <a href="#visitanos" class="btn btn-outline">Cómo llegar</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-main">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1000&auto=format&fit=crop" alt="Café con leche y pan artesanal">
+      </div>
+      <div class="hero-img-small">
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?q=80&w=700&auto=format&fit=crop" alt="Croissants recién horneados">
+      </div>
+      <svg class="steam" width="60" height="90" viewBox="0 0 60 90">
+        <path class="steam-path steam-1" d="M15 90 C 5 70, 25 60, 15 40 C 5 20, 25 10, 15 0" fill="none" stroke="#8A9A7E" stroke-width="3" stroke-linecap="round"/>
+        <path class="steam-path steam-2" d="M35 90 C 25 70, 45 60, 35 40 C 25 20, 45 10, 35 0" fill="none" stroke="#D4A947" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="ribbon">
+    <div class="ribbon-track">
+      <span>Horneado diario</span><span class="dot">●</span><span>Levadura madre</span><span class="dot">●</span><span>Café de especialidad</span><span class="dot">●</span>
+      <span>Horneado diario</span><span class="dot">●</span><span>Levadura madre</span><span class="dot">●</span><span>Café de especialidad</span><span class="dot">●</span>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="section-heading">
+      <p class="eyebrow">Nuestra carta</p>
+      <h2>Del horno a tu mesa</h2>
+      <p class="section-sub">Filtra por lo que buscas hoy.</p>
+    </div>
+
+    <div class="menu-filters" id="menuFilters">
+      <button class="filter-chip active" data-filter="todo">Todo</button>
+      <button class="filter-chip" data-filter="vegano">🌱 Vegano</button>
+      <button class="filter-chip" data-filter="sin-gluten">🌾 Sin gluten</button>
+      <button class="filter-chip" data-filter="favorito">⭐ Favoritos</button>
+      <button class="filter-chip" data-filter="dulce">🍯 Dulce</button>
+      <button class="filter-chip" data-filter="salado">🧀 Salado</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"><!-- JS --></div>
+    <p class="menu-empty" id="menuEmptyMsg">No encontramos productos con ese filtro por ahora.</p>
+  </section>
+
+  <section class="galeria" id="galeria">
+    <div class="section-heading">
+      <p class="eyebrow">Un vistazo</p>
+      <h2>La panadería en imágenes</h2>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"><!-- JS --></div>
+  </section>
+
+  <section class="nosotros" id="nosotros">
+    <div class="nosotros-content">
+      <p class="eyebrow">Nuestra historia</p>
+      <h2>Una receta que<br>pasa de mano en mano.</h2>
+      <p>Migas empezó en la cocina de una casa antigua de Ñuñoa, con una masa madre que hoy tiene más de seis años. Seguimos horneando en tandas pequeñas, para que cada pan salga como debe: con costra crujiente y miga tibia.</p>
+      <p>Trabajamos con productores locales para la harina, la miel y el café — porque un buen pan empieza mucho antes del horno.</p>
+    </div>
+    <div class="nosotros-img" style="background-image:url('https://images.unsplash.com/photo-1568254183919-78a4f43a2877?q=80&w=1200&auto=format&fit=crop')"></div>
+  </section>
+
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <div>
+        <p class="eyebrow">No te pierdas nada</p>
+        <h2>Recibe el pan de la semana</h2>
+        <p class="newsletter-sub">Cada viernes contamos qué horneamos para el fin de semana y compartimos promociones exclusivas.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <div class="field">
+          <input type="email" id="newsletterEmail" placeholder="tu@correo.com" required>
+          <button type="submit" class="btn btn-primary">Suscribirme</button>
+        </div>
+        <p class="newsletter-msg" id="newsletterMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="visitanos" id="visitanos">
+    <div class="section-heading">
+      <p class="eyebrow">Visítanos</p>
+      <h2>Te esperamos con algo recién hecho</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h4>Dirección</h4>
+        <p>Av. Irarrázaval 3480, Ñuñoa</p>
+      </div>
+      <div class="visit-card">
+        <h4>Horario</h4>
+        <p>Lunes a sábado, 7:00 – 20:00</p>
+        <p>Domingo, 8:00 – 14:00</p>
+      </div>
+      <div class="visit-card">
+        <h4>Contacto</h4>
+        <p>+56 9 8765 4321</p>
+        <p>hola@migas.cl</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="mark">Migas</p>
+    <div class="footer-links">
+      <a href="#menu">Menú</a>
+      <a href="#galeria">Galería</a>
+      <a href="#visitanos">Visítanos</a>
+    </div>
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </div>
+  </div>
+  <p class="footer-legal">Maqueta de sitio web con fines de presentación — Migas © 2026</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">✕</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev">‹</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext">›</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
